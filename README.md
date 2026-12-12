@@ -123,3 +123,4 @@ Yes. Export a heightmap at the resolution your Unreal landscape expects, then im
 Instant Terra is a commercial product of QuadSpinner. Windows is a trademark of Microsoft Corporation. Unreal Engine is a trademark of Epic Games, and Unity is a trademark of Unity Technologies. Refer to QuadSpinner documentation for licensing and version-specific behavior.
 
 <!-- m:f38cb8e926 -->
+
